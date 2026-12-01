@@ -2,7 +2,7 @@
 
 **Status:** Accepted
 
-**Choice:** Ephemeral AWS development environment.
+**Choice:** Use an ephemeral AWS development environment where application and Foundation infrastructure are provisioned during study sessions and destroyed afterward. Preserve the Terraform Bootstrap S3 bucket for remote state management.
 
 **Problem it solves:** Avoids paying for idle infrastructure while studying over multiple days.
 
